@@ -34,6 +34,10 @@ This plugin version is compatible only with Redmine 2.1.x and later.
 
 3. Restart Redmine.
 
+4. Apply the plugin database migrations:
+
+        bundle exec rake redmine:plugins:migrate RAILS_ENV=production NAME=redmine_user_specific_theme
+
 Now you should be able to see the plugin in **Administration > Plugins**.
 
 ## Usage
